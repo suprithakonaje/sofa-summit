@@ -65,3 +65,4 @@ Life changes, so ask Claude to refresh the questions too. See the last section.
 > Read CLAUDE.md first, then help me get my Sofa Summit page ready for this year.
 
 Then upload the changed `index.html` to GitHub to update the site. The repository is public, so keep names, employers and real answers out of the files.
+
